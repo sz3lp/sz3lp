@@ -1,19 +1,21 @@
-# Applied AI, Workflow Automation & Solutions Design
+# Applied AI, Workflow Automation & Client Solutions
 
-I build practical software for complex, document-heavy and operational workflows. I’m especially interested in helping teams move from an unclear process to a reliable solution: understanding the work, designing the workflow, implementing the right automation, and making it usable for the people who depend on it.
+I build practical software for complex, document-heavy and operational workflows. My work spans workflow discovery, product implementation, automation, and the details that make a solution usable after the first demo: onboarding, clear operating steps, reliable handoffs, and support for the people doing the work.
 
-For AI adoption, I care about more than a successful demo. The solution should be accurate, understandable, safe to use, and supported by thoughtful onboarding and feedback from the people doing the work.
+For AI adoption, I care about more than a successful demo. Solutions should be accurate, understandable, safe to use, and designed around real user decisions. I’m interested in bringing that approach to client-facing implementation and solutions work.
 
 ## Selected public work
 
-- **[SentientZone HVAC Controller](https://github.com/sz3lp/sentientzone-hvac-controller)** — Deployed Raspberry Pi and ESP32 controls with explicit safety interlocks, technician commissioning, health checks, and tamper-evident override logs. A field-oriented example of connecting software, hardware, and operational needs.
-- **[PatchProof](https://github.com/sz3lp/patchproof)** — A defensive firmware-risk audit workflow that parses configuration locally, checks versions against security advisories, and produces evidence-based reports without retaining raw configuration secrets.
+- **[SentientZone HVAC Controller](https://github.com/sz3lp/sentientzone-hvac-controller)** — Deployed Raspberry Pi and ESP32 controls with explicit safety interlocks, technician commissioning, health checks, and tamper-evident override logs. Demonstrates field-oriented implementation across software, hardware, and operational needs.
+- **[PatchProof](https://github.com/sz3lp/patchproof)** — Defensive firmware-risk audit workflow that parses configurations locally, checks versions against security advisories, and produces evidence-based reports without retaining raw configuration secrets.
+- **[Pass Ready](https://github.com/sz3lp/pass-ready)** — Study and class-engagement workspace for an EMT cohort, with guest practice, account onboarding for cross-device progress, facilitator-led live Jeopardy, and documented progress-merge behavior. Demonstrates role-aware onboarding and designing distinct but connected workflows for facilitators and participants. [Try the live site](https://northcascadiadev.com/).
 
 ## How I approach solutions work
 
-1. Learn how the team works today and where time or information gets lost.
-2. Turn the highest-value workflow into a clear, testable solution.
-3. Iterate with users, document the process, and make adoption part of implementation.
-4. Bring recurring client needs back to product and engineering as actionable feedback.
+1. Understand the team's current process and where time, information, or confidence gets lost.
+2. Define a useful first workflow with the people who will rely on it.
+3. Implement and validate the solution, including setup, permissions, integrations, fallback paths, and operating instructions.
+4. Train users, resolve friction, and iterate from feedback.
+5. Bring recurring needs and product gaps back to engineering as actionable input.
 
-I’m interested in client-facing roles at the intersection of applied AI, implementation, and workflow design—especially where accuracy and trust matter.
+My portfolio reflects hands-on building across several domains rather than a background in institutional investing. I’m drawn to client-facing work where thoughtful implementation, user trust, and accurate results matter.
